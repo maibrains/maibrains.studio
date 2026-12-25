@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>マーケティング目的の個人情報収集・利用同意 - Pause Rabbit</title>
+    <style>
+        html { color-scheme: light; }
+        html[data-theme="dark"] { color-scheme: dark; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif; max-width: 800px; margin: 0 auto; padding: 24px; line-height: 1.75; color: #333; background: #fff; }
+        h1 { font-size: 1.5rem; }
+        h2 { font-size: 1.2rem; margin-top: 2.2rem; }
+        p, li, th, td { font-size: 0.95rem; }
+        table { display: block; width: 100%; overflow-x: auto; border-collapse: collapse; margin: 1rem 0; }
+        th, td { min-width: 8rem; padding: 0.65rem; border: 1px solid #ddd; text-align: left; vertical-align: top; }
+        th { background: #f6f6f6; }
+        code { padding: 0.1rem 0.25rem; background: #f3f3f3; border-radius: 3px; }
+        a { color: #2457c5; }
+        blockquote { margin: 1.2rem 0; padding: 0.8rem 1rem; border-left: 4px solid #ddd; background: #f8f8f8; }
+        .date { color: #666; font-size: 0.85rem; }
+        .language { text-align: right; font-size: 0.85rem; }
+        .theme-toggle { padding: 0; border: 0; color: #2457c5; background: transparent; font: inherit; text-decoration: underline; cursor: pointer; }
+        html[data-theme="dark"] body { color: #e5e5e5; background: #1b1b1b; }
+        html[data-theme="dark"] a, html[data-theme="dark"] .theme-toggle { color: #8ab4f8; }
+        html[data-theme="dark"] .date { color: #aaa; }
+        html[data-theme="dark"] th, html[data-theme="dark"] td { border-color: #555; }
+        html[data-theme="dark"] th, html[data-theme="dark"] code { background: #2c2c2c; }
+        html[data-theme="dark"] blockquote { border-color: #555; background: #242424; }
+    </style>
+</head>
+<body>
+<p class="language"><button type="button" class="theme-toggle" data-dark-label="ダークモード" data-light-label="ライトモード">ダークモード</button> · <a href="marketing-policy-ko.html">한국어</a> · <a href="marketing-policy-en.html">English</a></p>
+<h1>マーケティング目的の個人情報収集・利用同意</h1>
+<p class="date">施行日：2026年12月26日</p>
+<p>マイブレインズ（MAIBRAINS）は、Pause Rabbitの会員に割引、キャンペーンおよびサービスのお知らせをメールでお送りするため、以下のとおり個人情報を取り扱います。この同意は任意であり、同意されない場合でも会員登録および主要サービスのご利用に不利益はありません。</p>
+
+<h2>同意内容</h2>
+<table><tbody>
+    <tr><th>項目</th><th>内容</th></tr>
+    <tr><td>収集・利用する情報</td><td>メールアドレス、内部会員識別子、現在の受信同意状況および同意日時</td></tr>
+    <tr><td>利用目的</td><td>Pause Rabbitの割引、プロモーション、キャンペーン、新機能およびサービスに関するお知らせのご案内ならびに同意状態の適用</td></tr>
+    <tr><td>送信手段</td><td>メール</td></tr>
+    <tr><td>保管期間</td><td>受信同意の撤回または退会時まで（退会時点の同意日時は2年間、別途保管）</td></tr>
+    <tr><td>委託先</td><td>株式会社AXZ（Daum Smart Work）：メールの送受信およびメールボックスの管理</td></tr>
+</tbody></table>
+
+<h2>利用条件</h2>
+<ol>
+    <li>マーケティングメールは、別途同意いただいた会員にのみ送信します。</li>
+    <li>広告メールには、適用法令に基づく広告表示、送信者情報および無料で容易にご利用できる配信停止（受信拒否）手段を記載します。</li>
+    <li>利用者は、アプリ内の<code>[設定 &gt; 利用規約・ポリシー &gt; マーケティングポリシー]</code>からいつでも同意の撤回または再同意を行うことができ、メールに記載された配信停止手段もご利用いただけます。</li>
+    <li>配信停止のご連絡を受け付けた場合は、速やかに送信対象から除外し、処理結果をご案内します。</li>
+    <li>配信停止および同意の撤回に際し、利用者に費用をご負担いただくことはありません。</li>
+    <li>適用法令により求められる場合、運営者は2年ごとに送信者情報、同意日ならびに維持・撤回の方法とあわせて、受信同意の事実を改めてお知らせします。</li>
+    <li>退会後のサービス改善に関するご意見へのフォローアップ連絡についての同意は、本マーケティング同意とは別に取り扱います。</li>
+</ol>
+
+<h2>任意同意の表示文</h2>
+<blockquote>［任意］上記の内容を確認のうえ、マーケティング目的での個人情報の収集・利用およびメール受信に同意します。</blockquote>
+<p>同意または撤回に関するお問い合わせ：contact@maibrains.studio</p>
+<script>
+    const themeToggle = document.querySelector('.theme-toggle');
+    const applyTheme = (theme) => {
+        document.documentElement.dataset.theme = theme;
+        localStorage.setItem('pause-rabbit-theme', theme);
+        themeToggle.textContent = theme === 'dark' ? themeToggle.dataset.lightLabel : themeToggle.dataset.darkLabel;
+    };
+    applyTheme(localStorage.getItem('pause-rabbit-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+    themeToggle.addEventListener('click', () => applyTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'));
+</script>
+</body>
+</html>
